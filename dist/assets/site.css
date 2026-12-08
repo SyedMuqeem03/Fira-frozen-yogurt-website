@@ -103,12 +103,12 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .signature-carousel-control { min-height: 44px; padding: .6rem 1rem; border: 1px solid rgba(28, 42, 61, .22); border-radius: 999px; background: var(--paper); color: var(--navy); font: 700 .88rem var(--sans); cursor: pointer; }
 .signature-carousel-control:hover:not(:disabled) { border-color: var(--berry); background: var(--berry-pale); }
 .signature-carousel-control:disabled { opacity: .5; cursor: default; }
-.signature-grid { display: grid; grid-auto-flow: column; grid-auto-columns: 42%; grid-template-rows: 1fr; gap: 1.1rem; overflow-x: auto; padding: .15rem .1rem 1.15rem; scroll-snap-type: x mandatory; scroll-padding-inline: .25rem; overscroll-behavior-inline: contain; scrollbar-color: var(--berry) rgba(28, 42, 61, .12); scrollbar-width: thin; }
+.signature-grid { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(270px, 27vw, 360px); grid-template-rows: 1fr; gap: 1.1rem; overflow-x: auto; padding: .15rem .1rem 1.15rem; scroll-snap-type: x mandatory; scroll-padding-inline: .25rem; overscroll-behavior-inline: contain; scrollbar-color: var(--berry) rgba(28, 42, 61, .12); scrollbar-width: thin; }
 .signature-grid::-webkit-scrollbar { height: 8px; }
 .signature-grid::-webkit-scrollbar-track { border-radius: 999px; background: rgba(28, 42, 61, .12); }
 .signature-grid::-webkit-scrollbar-thumb { border-radius: 999px; background: var(--berry); }
 .signature-card { min-width: 0; height: 100%; overflow: hidden; border: 1px solid rgba(28, 42, 61, .1); border-radius: 18px; background: var(--paper); box-shadow: 0 14px 36px rgba(28, 42, 61, .08); scroll-snap-align: start; }
-.signature-cup-photo { aspect-ratio: 3 / 2; overflow: hidden; background: var(--sky); }
+.signature-cup-photo { aspect-ratio: 1 / 1; overflow: hidden; background: var(--sky); }
 .signature-cup-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .signature-cup-copy { padding: 1.15rem 1.15rem 1.35rem; }
 .signature-cup-copy h3 { margin: 0 0 .4rem; color: var(--navy); font-family: var(--display); font-size: clamp(1.4rem, 2vw, 1.8rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.12; }
@@ -199,7 +199,7 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
   .flavor-gallery { min-height: 360px; }
   .gallery-photo-tall { height: 350px; }
   .gallery-photo-small { height: 275px; margin-top: 3rem; }
-  .signature-grid { grid-auto-columns: 68%; gap: .85rem; }
+  .signature-grid { grid-auto-columns: 48%; gap: .85rem; }
   .signature-cup-copy { padding: .95rem .85rem 1.1rem; }
   .signature-cup-copy h3 { font-size: clamp(1.3rem, 5vw, 1.7rem); }
   .signature-cup-copy p { font-size: .86rem; }
@@ -239,7 +239,7 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
   .gallery-photo-small { height: 225px; margin-top: 2.5rem; border-radius: 15px 15px 105px 15px; }
   .signature-section { padding-block: 4.5rem; }
   .signature-section .section-heading { margin-bottom: 1.8rem; }
-  .signature-grid { grid-auto-columns: 86%; gap: .65rem; }
+  .signature-grid { gap: .65rem; }
   .signature-card { border-radius: 14px; }
   .signature-cup-copy { padding: .8rem .75rem 1rem; }
   .signature-cup-copy h3 { font-size: 1.35rem; }
@@ -274,6 +274,13 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
   .footer-location { font-size: .76rem; }
   .site-footer nav { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, 1fr); gap: .55rem .8rem; }
   .site-footer nav a { font-size: .82rem; }
+}
+
+@media (max-width: 640px) {
+  .signature-carousel-controls { display: none; }
+  .signature-grid { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 1rem; overflow: visible; padding: 0; scroll-snap-type: none; scrollbar-width: none; }
+  .signature-grid::-webkit-scrollbar { display: none; }
+  .signature-card { height: auto; scroll-snap-align: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
