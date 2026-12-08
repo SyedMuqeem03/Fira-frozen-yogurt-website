@@ -35,8 +35,8 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .home-page .site-header { position: absolute; top: 0; right: 0; left: 0; background: transparent; border: 0; backdrop-filter: none; }
 .header-inner { width: min(var(--page-max), calc(100% - 3.5rem)); min-height: 82px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .wordmark { color: var(--navy); font-family: var(--sans); font-size: 2rem; font-weight: 750; letter-spacing: -.09em; line-height: 1; text-decoration: none; }
-.logo-link { display: flex; flex: 0 0 auto; align-items: center; }
-.brand-logo { display: block; width: 120px; height: 76px; object-fit: contain; mix-blend-mode: multiply; }
+.logo-link { display: flex; flex: 0 0 auto; align-items: center; width: 120px; height: 76px; overflow: hidden; border-radius: 50%; background: var(--cream); isolation: isolate; }
+.brand-logo { display: block; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .primary-navigation { display: flex; align-items: center; gap: clamp(1.3rem, 3vw, 2.6rem); }
 .primary-navigation a, .site-footer nav a { color: var(--navy); font-size: .94rem; font-weight: 600; text-decoration: none; }
 .home-page .primary-navigation a { color: var(--paper); text-shadow: 0 1px 12px rgba(17, 29, 44, .6); }
@@ -151,7 +151,7 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 @media (max-width: 780px) {
   .page-width, .header-inner { width: min(100% - 2rem, var(--page-max)); }
   .header-inner { min-height: 72px; }
-  .brand-logo { width: 104px; height: 68px; }
+  .logo-link { width: 104px; height: 68px; }
   .menu-toggle { display: grid; }
   .primary-navigation { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: .5rem 1rem 1rem; border-bottom: 1px solid rgba(28, 42, 61, .13); background: var(--cream); box-shadow: 0 16px 22px rgba(28, 42, 61, .08); }
   .primary-navigation.is-open { display: flex; }
