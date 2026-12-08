@@ -20,36 +20,21 @@
   }
 
   const video = document.getElementById('hero-video');
-  const videoToggle = document.getElementById('video-toggle');
   const videoFallback = document.getElementById('video-fallback');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  if (video && videoToggle) {
+  if (video) {
     const showFallback = () => {
       video.hidden = true;
-      videoToggle.hidden = true;
       if (videoFallback) videoFallback.hidden = false;
     };
 
     if (reducedMotion.matches) {
       video.pause();
       video.hidden = true;
-      videoToggle.hidden = true;
     } else {
       video.play().catch(showFallback);
       video.addEventListener('error', showFallback, { once: true });
-      videoToggle.addEventListener('click', () => {
-        if (video.paused) {
-          video.play().then(() => {
-            videoToggle.textContent = 'Pause video';
-            videoToggle.setAttribute('aria-label', 'Pause background video');
-          }).catch(showFallback);
-        } else {
-          video.pause();
-          videoToggle.textContent = 'Play video';
-          videoToggle.setAttribute('aria-label', 'Play background video');
-        }
-      });
     }
   }
 })();
