@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e9">
+  <meta name="description" content="Find Fira in Williamsburg for Greek frozen yogurt, featured flavors, and toppings to make your cup your own.">
+  <title>Fira | Home</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Fira home">Fira</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-navigation" class="primary-navigation" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit</a>
+        <a class="nav-contact" href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-poster" src="assets/hero-poster.jpg" alt="A Fira cup of Greek frozen yogurt held in a hand.">
+      <video class="hero-video" id="hero-video" aria-label="Video of customers and Greek frozen yogurt in the Fira shop" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
+        <source src="assets/hero-wide.mp4" type="video/mp4" media="(min-width: 740px)">
+        <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 739px)">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow hero-eyebrow">Williamsburg, Brooklyn</p>
+        <h1 id="hero-title">Greek frozen yogurt,<br><em>your way.</em></h1>
+        <p class="hero-copy">Find Fira in Williamsburg for Greek frozen yogurt, featured flavors, and toppings to make your cup your own.</p>
+        <div class="button-row">
+          <a class="button button-berry" href="#featured-flavors">Explore Featured Flavors</a>
+          <a class="button button-light" href="https://www.google.com/maps/search/?api=1&amp;query=Fira%2C%20294%20Bedford%20Avenue%2C%20Brooklyn%2C%20New%20York%2011249%2C%20United%20States" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </div>
+      <button class="video-toggle" id="video-toggle" type="button" aria-label="Pause background video">Pause video</button>
+      <a class="video-fallback" id="video-fallback" href="assets/hero-mobile.mp4" target="_blank" rel="noopener noreferrer" hidden>Play video</a>
+    </section>
+
+    <section class="section featured-section page-width" id="featured-flavors" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <h2 id="featured-title">Featured Flavors</h2>
+        <p class="section-note">Examples, not a complete menu.</p>
+      </div>
+      <div class="flavor-layout">
+        <div class="flavor-list" aria-label="Featured flavor examples">
+          <p>Tart</p>
+          <p>Strawberry</p>
+          <p>Mango</p>
+        </div>
+        <div class="flavor-gallery">
+          <figure class="gallery-photo gallery-photo-tall">
+            <img src="assets/strawberry.jpg" alt="Greek frozen yogurt with strawberries and red sauce" loading="lazy" width="1024" height="1272">
+          </figure>
+          <figure class="gallery-photo gallery-photo-small">
+            <img src="assets/product-blue-cup.jpg" alt="A Fira cup of Greek frozen yogurt with golden topping against a blue background" loading="lazy" width="1024" height="1272">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="toppings-section" aria-labelledby="toppings-title">
+      <div class="toppings-inner page-width">
+        <div class="toppings-copy">
+          <p class="eyebrow">Make your cup your own</p>
+          <h2 id="toppings-title">Toppings to explore</h2>
+          <p class="section-note">Examples, not a complete menu.</p>
+          <ul class="topping-list">
+            <li>Pistachio sauce</li>
+            <li>kataifi (crisp shredded pastry)</li>
+            <li>Sour cherries</li>
+            <li>Raspberry jam</li>
+            <li>Peanut butter sauce</li>
+            <li>Streusel</li>
+          </ul>
+        </div>
+        <div class="toppings-gallery">
+          <figure class="topping-photo topping-photo-large">
+            <img src="assets/toppings-cup.jpg" alt="A cup of Greek frozen yogurt with chopped toppings" loading="lazy" width="1024" height="1272">
+          </figure>
+          <figure class="topping-photo topping-photo-small">
+            <img src="assets/toppings-drizzle.jpg" alt="A spoon adding topping to a cup of Greek frozen yogurt" loading="lazy" width="1024" height="1272">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-visit page-width" aria-label="Find Fira">
+      <div>
+        <p class="eyebrow">Find Fira</p>
+        <p class="home-address">294 Bedford Ave, Brooklyn, NY 11249</p>
+      </div>
+      <a class="button button-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Fira%2C%20294%20Bedford%20Avenue%2C%20Brooklyn%2C%20New%20York%2011249%2C%20United%20States" target="_blank" rel="noopener noreferrer">Get Directions</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <a class="wordmark footer-wordmark" href="index.html" aria-label="Fira home">Fira</a>
+      <span class="footer-location">Williamsburg, Brooklyn</span>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
