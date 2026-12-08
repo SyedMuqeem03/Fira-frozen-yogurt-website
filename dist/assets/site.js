@@ -37,4 +37,32 @@
       video.addEventListener('error', showFallback, { once: true });
     }
   }
+
+  document.querySelectorAll('.signature-carousel').forEach((carousel) => {
+    const rail = carousel.querySelector('.signature-grid');
+    const slides = carousel.querySelectorAll('.signature-card');
+    const previous = carousel.querySelector('[data-carousel-prev]');
+    const next = carousel.querySelector('[data-carousel-next]');
+
+    if (!rail || !slides.length || !previous || !next) return;
+
+    const updateControls = () => {
+      const maxScroll = rail.scrollWidth - rail.clientWidth;
+      previous.disabled = rail.scrollLeft <= 1;
+      next.disabled = rail.scrollLeft >= maxScroll - 1;
+    };
+
+    const move = (direction) => {
+      const gap = parseFloat(window.getComputedStyle(rail).columnGap) || 0;
+      const distance = slides[0].getBoundingClientRect().width + gap;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      rail.scrollBy({ left: direction * distance, behavior: reduceMotion ? 'auto' : 'smooth' });
+    };
+
+    previous.addEventListener('click', () => move(-1));
+    next.addEventListener('click', () => move(1));
+    rail.addEventListener('scroll', updateControls, { passive: true });
+    window.addEventListener('resize', updateControls, { passive: true });
+    updateControls();
+  });
 })();

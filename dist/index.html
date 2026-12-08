@@ -81,45 +81,51 @@
         <div class="section-heading">
           <p class="eyebrow">A few Fira favorites</p>
           <h2 id="signature-title">Signature Cups</h2>
-          <p class="section-note">Meet the named cups in Fira’s own photos.</p>
+          <p class="section-note">Swipe or use Previous and Next to explore the cups.</p>
         </div>
-        <div class="signature-grid">
-          <article class="signature-card">
-            <figure class="signature-cup-photo">
-              <img src="assets/signature-fira-special.jpg" alt="The Fira Special, a Greek frozen yogurt cup topped with pistachio, golden drizzle, and crisp kataifi." loading="lazy" width="3273" height="4096">
-            </figure>
-            <div class="signature-cup-copy">
-              <h3>The Fira Special</h3>
-              <p>A creamy cup finished with golden drizzle, pistachio, and crisp kataifi.</p>
-            </div>
-          </article>
-          <article class="signature-card">
-            <figure class="signature-cup-photo">
-              <img src="assets/signature-pb-j.jpg" alt="The PB &amp; J Greek frozen yogurt cup with a berry ribbon and crunchy topping." loading="lazy" width="3273" height="4096">
-            </figure>
-            <div class="signature-cup-copy">
-              <h3>PB &amp; J</h3>
-              <p>A sweet, nutty pairing with a bright berry ribbon and a crunchy finish.</p>
-            </div>
-          </article>
-          <article class="signature-card">
-            <figure class="signature-cup-photo">
-              <img src="assets/signature-dubai-twist.jpg" alt="The Dubai Twist Greek frozen yogurt cup topped with pistachio and crisp kataifi." loading="lazy" width="3273" height="4096">
-            </figure>
-            <div class="signature-cup-copy">
-              <h3>Dubai Twist</h3>
-              <p>Pistachio and crisp kataifi bring color and a generous crunch.</p>
-            </div>
-          </article>
-          <article class="signature-card">
-            <figure class="signature-cup-photo">
-              <img src="assets/signature-cherry-rose.jpg" alt="The Cherry Rose Greek frozen yogurt cup with a red swirl and dark berries." loading="lazy" width="3273" height="4096">
-            </figure>
-            <div class="signature-cup-copy">
-              <h3>Cherry Rose</h3>
-              <p>A rosy swirl and dark berry accents make a bright, fruit-forward finish.</p>
-            </div>
-          </article>
+        <div class="signature-carousel">
+          <div class="signature-carousel-controls" role="group" aria-label="Signature cup navigation">
+            <button class="signature-carousel-control" type="button" data-carousel-prev aria-controls="signature-cups-track" aria-label="Previous signature cups">Previous</button>
+            <button class="signature-carousel-control" type="button" data-carousel-next aria-controls="signature-cups-track" aria-label="Next signature cups">Next</button>
+          </div>
+          <div class="signature-grid" id="signature-cups-track" tabindex="0" role="region" aria-label="Fira signature cups">
+            <article class="signature-card" role="group" aria-roledescription="slide" aria-label="1 of 4">
+              <figure class="signature-cup-photo">
+                <img src="assets/signature-fira-special.jpg" alt="The Fira Special, a Greek frozen yogurt cup topped with pistachio, golden drizzle, and crisp kataifi." loading="lazy" width="3273" height="4096">
+              </figure>
+              <div class="signature-cup-copy">
+                <h3>The Fira Special</h3>
+                <p>A creamy cup finished with golden drizzle, pistachio, and crisp kataifi.</p>
+              </div>
+            </article>
+            <article class="signature-card" role="group" aria-roledescription="slide" aria-label="2 of 4">
+              <figure class="signature-cup-photo">
+                <img src="assets/signature-pb-j.jpg" alt="The PB &amp; J Greek frozen yogurt cup with a berry ribbon and crunchy topping." loading="lazy" width="3273" height="4096">
+              </figure>
+              <div class="signature-cup-copy">
+                <h3>PB &amp; J</h3>
+                <p>A sweet, nutty pairing with a bright berry ribbon and a crunchy finish.</p>
+              </div>
+            </article>
+            <article class="signature-card" role="group" aria-roledescription="slide" aria-label="3 of 4">
+              <figure class="signature-cup-photo">
+                <img src="assets/signature-dubai-twist.jpg" alt="The Dubai Twist Greek frozen yogurt cup topped with pistachio and crisp kataifi." loading="lazy" width="3273" height="4096">
+              </figure>
+              <div class="signature-cup-copy">
+                <h3>Dubai Twist</h3>
+                <p>Pistachio and crisp kataifi bring color and a generous crunch.</p>
+              </div>
+            </article>
+            <article class="signature-card" role="group" aria-roledescription="slide" aria-label="4 of 4">
+              <figure class="signature-cup-photo">
+                <img src="assets/signature-cherry-rose.jpg" alt="The Cherry Rose Greek frozen yogurt cup with a red swirl and dark berries." loading="lazy" width="3273" height="4096">
+              </figure>
+              <div class="signature-cup-copy">
+                <h3>Cherry Rose</h3>
+                <p>A rosy swirl and dark berry accents make a bright, fruit-forward finish.</p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
