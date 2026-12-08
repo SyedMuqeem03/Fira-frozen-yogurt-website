@@ -13,7 +13,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="index.html" aria-label="Fira home">Fira</a>
+      <a class="logo-link" href="index.html" aria-label="Fira home"><img class="brand-logo" src="assets/fira-logo.png" alt=""></a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -28,10 +28,9 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-poster" src="assets/hero-poster.jpg" alt="A Fira cup of Greek frozen yogurt held in a hand.">
-      <video class="hero-video" id="hero-video" aria-label="Video of customers and Greek frozen yogurt in the Fira shop" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
-        <source src="assets/hero-wide.mp4" type="video/mp4" media="(min-width: 740px)">
-        <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 739px)">
+      <img class="hero-poster" src="assets/berry-toppings-cup.jpg" alt="A Fira cup topped with berries and chocolate pieces.">
+      <video class="hero-video" id="hero-video" aria-label="Muted video of customers inside the Fira shop" autoplay muted loop playsinline preload="metadata" poster="assets/berry-toppings-cup.jpg">
+        <source src="assets/hero-mobile.mp4" type="video/mp4">
       </video>
       <div class="hero-shade"></div>
       <div class="hero-content page-width">
@@ -50,20 +49,29 @@
     <section class="section featured-section page-width" id="featured-flavors" aria-labelledby="featured-title">
       <div class="section-heading">
         <h2 id="featured-title">Featured Flavors</h2>
-        <p class="section-note">Examples, not a complete menu.</p>
+        <p class="section-note">A few flavors to start with. Examples, not a complete menu.</p>
       </div>
       <div class="flavor-layout">
         <div class="flavor-list" aria-label="Featured flavor examples">
-          <p>Tart</p>
-          <p>Strawberry</p>
-          <p>Mango</p>
+          <article class="flavor-card">
+            <h3>Tart</h3>
+            <p>Bright and tangy, with a clean finish that plays well with sweet toppings.</p>
+          </article>
+          <article class="flavor-card">
+            <h3>Strawberry</h3>
+            <p>Sweet berry notes and a familiar strawberry flavor in every spoonful.</p>
+          </article>
+          <article class="flavor-card">
+            <h3>Mango</h3>
+            <p>A sunny, tropical flavor with mellow fruit sweetness.</p>
+          </article>
         </div>
         <div class="flavor-gallery">
           <figure class="gallery-photo gallery-photo-tall">
-            <img src="assets/strawberry.jpg" alt="Greek frozen yogurt with strawberries and red sauce" loading="lazy" width="1024" height="1272">
+            <img src="assets/fruit-cup-closeup.jpg" alt="A close view of Greek frozen yogurt with fruit and chocolate toppings." loading="lazy" width="2421" height="3228">
           </figure>
           <figure class="gallery-photo gallery-photo-small">
-            <img src="assets/product-blue-cup.jpg" alt="A Fira cup of Greek frozen yogurt with golden topping against a blue background" loading="lazy" width="1024" height="1272">
+            <img src="assets/cup-in-hand.jpg" alt="A Fira cup of Greek frozen yogurt topped with pistachio sauce, held in a hand." loading="lazy" width="834" height="836">
           </figure>
         </div>
       </div>
@@ -76,20 +84,20 @@
           <h2 id="toppings-title">Toppings to explore</h2>
           <p class="section-note">Examples, not a complete menu.</p>
           <ul class="topping-list">
-            <li>Pistachio sauce</li>
-            <li>kataifi (crisp shredded pastry)</li>
-            <li>Sour cherries</li>
-            <li>Raspberry jam</li>
-            <li>Peanut butter sauce</li>
-            <li>Streusel</li>
+            <li><strong>Pistachio sauce</strong><span>A nutty, smooth drizzle.</span></li>
+            <li><strong>kataifi</strong><span>Crisp shredded pastry for a delicate crunch.</span></li>
+            <li><strong>Sour cherries</strong><span>A tart fruit accent.</span></li>
+            <li><strong>Raspberry jam</strong><span>A sweet-tart berry swirl.</span></li>
+            <li><strong>Peanut butter sauce</strong><span>A smooth, savory-sweet finish.</span></li>
+            <li><strong>Streusel</strong><span>A crumbly, lightly sweet bite.</span></li>
           </ul>
         </div>
         <div class="toppings-gallery">
           <figure class="topping-photo topping-photo-large">
-            <img src="assets/toppings-cup.jpg" alt="A cup of Greek frozen yogurt with chopped toppings" loading="lazy" width="1024" height="1272">
+            <img src="assets/toppings-display.jpg" alt="Bowls of colorful toppings arranged at the Fira counter." loading="lazy" width="1800" height="1262">
           </figure>
           <figure class="topping-photo topping-photo-small">
-            <img src="assets/toppings-drizzle.jpg" alt="A spoon adding topping to a cup of Greek frozen yogurt" loading="lazy" width="1024" height="1272">
+            <img src="assets/pistachio-cup.jpg" alt="Greek frozen yogurt topped with pistachio sauce and fruit." loading="lazy" width="1275" height="2268">
           </figure>
         </div>
       </div>
