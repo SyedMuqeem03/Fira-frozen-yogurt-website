@@ -101,18 +101,45 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .signature-section .section-heading { margin-bottom: 2.5rem; }
 .signature-carousel-controls { display: flex; justify-content: flex-end; gap: .65rem; margin: -1rem 0 1rem; }
 .signature-carousel-control { min-height: 44px; padding: .6rem 1rem; border: 1px solid rgba(28, 42, 61, .22); border-radius: 999px; background: var(--paper); color: var(--navy); font: 700 .88rem var(--sans); cursor: pointer; }
-.signature-carousel-control:hover:not(:disabled) { border-color: var(--berry); background: var(--berry-pale); }
+.signature-carousel-control:hover:not(:disabled) { border-color: var(--berry); background: var(--berry-pale); transform: translateY(-2px); }
+.signature-carousel-control { transition: border-color .2s ease, background-color .2s ease, transform .2s ease; }
 .signature-carousel-control:disabled { opacity: .5; cursor: default; }
 .signature-grid { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(270px, 27vw, 360px); grid-template-rows: 1fr; gap: 1.1rem; overflow-x: auto; padding: .15rem .1rem 1.15rem; scroll-snap-type: x mandatory; scroll-padding-inline: .25rem; overscroll-behavior-inline: contain; scrollbar-color: var(--berry) rgba(28, 42, 61, .12); scrollbar-width: thin; }
 .signature-grid::-webkit-scrollbar { height: 8px; }
 .signature-grid::-webkit-scrollbar-track { border-radius: 999px; background: rgba(28, 42, 61, .12); }
 .signature-grid::-webkit-scrollbar-thumb { border-radius: 999px; background: var(--berry); }
-.signature-card { min-width: 0; height: 100%; overflow: hidden; border: 1px solid rgba(28, 42, 61, .1); border-radius: 18px; background: var(--paper); box-shadow: 0 14px 36px rgba(28, 42, 61, .08); scroll-snap-align: start; }
+.signature-card { min-width: 0; height: 100%; overflow: hidden; border: 1px solid rgba(28, 42, 61, .1); border-radius: 18px; background: var(--paper); box-shadow: 0 14px 36px rgba(28, 42, 61, .08); scroll-snap-align: start; transition: transform .32s cubic-bezier(.2,.75,.25,1), box-shadow .32s ease, border-color .32s ease; }
 .signature-cup-photo { aspect-ratio: 1 / 1; overflow: hidden; background: var(--sky); }
-.signature-cup-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.signature-cup-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .55s cubic-bezier(.2,.75,.25,1); }
 .signature-cup-copy { padding: 1.15rem 1.15rem 1.35rem; }
 .signature-cup-copy h3 { margin: 0 0 .4rem; color: var(--navy); font-family: var(--display); font-size: clamp(1.4rem, 2vw, 1.8rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.12; }
 .signature-cup-copy p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.5; }
+@media (hover: hover) and (pointer: fine) {
+  .signature-card:hover { transform: translateY(-8px); border-color: rgba(157, 61, 93, .34); box-shadow: 0 24px 48px rgba(28, 42, 61, .15); }
+  .signature-card:hover .signature-cup-photo img { transform: scale(1.055); }
+}
+
+.google-reviews-section { padding-block: clamp(4.5rem, 8vw, 7rem); background: var(--paper); }
+.google-reviews-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.2rem; }
+.google-reviews-heading h2 { margin-bottom: .65rem; }
+.google-reviews-heading .section-note { font-size: 1rem; }
+.google-review-summary { flex: 0 0 auto; margin: 0 0 .4rem; color: var(--navy); font-size: 1.05rem; font-weight: 700; }
+.google-reviews-status { margin: 0; padding: 1.2rem 1.4rem; border: 1px solid rgba(28, 42, 61, .14); border-radius: 16px; background: var(--cream); color: var(--navy-soft); }
+.google-review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1rem; }
+.google-review-card { min-width: 0; padding: 1.35rem; border: 1px solid rgba(28, 42, 61, .12); border-radius: 18px; background: var(--cream); box-shadow: 0 12px 28px rgba(28, 42, 61, .06); animation: review-card-enter .42s both; }
+.google-review-stars { margin: 0 0 .8rem; color: var(--berry); font-size: 1rem; letter-spacing: .08em; }
+.google-review-text { min-height: 5.4em; margin: 0 0 1.15rem; color: var(--navy-soft); line-height: 1.65; overflow-wrap: anywhere; }
+.google-review-source-link { display: inline-block; margin: -.35rem 0 1rem; color: var(--berry-dark); font-size: .82rem; font-weight: 700; text-underline-offset: .2em; }
+.google-review-source-link:hover { color: var(--navy); }
+.google-review-author { display: flex; align-items: center; gap: .7rem; padding-top: .95rem; border-top: 1px solid rgba(28, 42, 61, .12); }
+.google-review-author img { width: 42px; height: 42px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; background: var(--sky); }
+.google-review-author-name { display: block; color: var(--navy); font-size: .92rem; font-weight: 700; text-decoration: none; }
+.google-review-author-name:hover { color: var(--berry-dark); }
+.google-review-date { display: block; color: var(--muted); font-size: .8rem; }
+.google-review-source { display: flex; align-items: center; gap: 1rem; margin-top: 1.25rem; }
+.google-maps-attribution { color: #5e5e5e; font-family: var(--sans); font-size: .875rem; font-style: normal; font-weight: 400; letter-spacing: normal; white-space: nowrap; }
+.google-review-provider, .google-review-provider a { color: #5e5e5e; font-family: var(--sans); font-size: .875rem; font-weight: 400; letter-spacing: normal; }
+@keyframes review-card-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 
 .toppings-section { padding-block: clamp(5rem, 9vw, 8rem); background: var(--sage); }
 .toppings-inner { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
@@ -256,6 +283,9 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
   .home-visit .button { width: 100%; }
   .page-intro { padding-block: 4.5rem; }
   .visit-layout { padding-top: 4.5rem; padding-bottom: 2rem; }
+  .google-reviews-heading { align-items: flex-start; flex-direction: column; gap: .75rem; margin-bottom: 1.5rem; }
+  .google-review-card { padding: 1.1rem; }
+  .google-review-text { min-height: 0; }
   .intro-image { height: 400px; }
   .about-gallery { grid-template-columns: 1fr 1fr; gap: .65rem; }
   .about-gallery figure { height: 230px; }
@@ -277,10 +307,9 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 }
 
 @media (max-width: 640px) {
-  .signature-carousel-controls { display: none; }
-  .signature-grid { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 1rem; overflow: visible; padding: 0; scroll-snap-type: none; scrollbar-width: none; }
-  .signature-grid::-webkit-scrollbar { display: none; }
-  .signature-card { height: auto; scroll-snap-align: none; }
+  .signature-carousel-controls { justify-content: flex-start; margin-top: -.55rem; }
+  .signature-grid { grid-auto-flow: column; grid-auto-columns: minmax(0, 84vw); grid-template-columns: none; grid-template-rows: 1fr; gap: .8rem; overflow-x: auto; overflow-y: hidden; padding: .15rem .1rem 1rem; scroll-snap-type: x mandatory; scroll-padding-inline: .1rem; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .signature-card { height: 100%; scroll-snap-align: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
