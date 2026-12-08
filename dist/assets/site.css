@@ -308,7 +308,7 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 
 @media (max-width: 640px) {
   .signature-carousel-controls { justify-content: flex-start; margin-top: -.55rem; }
-  .signature-grid { grid-auto-flow: column; grid-auto-columns: minmax(0, 84vw); grid-template-columns: none; grid-template-rows: 1fr; gap: .8rem; overflow-x: auto; overflow-y: hidden; padding: .15rem .1rem 1rem; scroll-snap-type: x mandatory; scroll-padding-inline: .1rem; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .signature-grid { grid-auto-flow: column; grid-auto-columns: minmax(280px, 84vw); grid-template-columns: none; grid-template-rows: 1fr; gap: .8rem; overflow-x: auto; overflow-y: hidden; padding: .15rem .1rem 1rem; scroll-snap-type: x mandatory; scroll-padding-inline: .1rem; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
   .signature-card { height: 100%; scroll-snap-align: start; }
 }
 

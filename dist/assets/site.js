@@ -75,7 +75,7 @@
     const cards = section.querySelector('[data-google-review-cards]');
     const mapsLink = section.querySelector('[data-google-maps-link]');
     const apiKey = window.FIRA_GOOGLE_MAPS_API_KEY;
-    const fallbackMessage = 'Google reviews are temporarily unavailable. You can still read them on Google Maps.';
+    const fallbackMessage = 'Google reviews will appear here once Google Places is connected. You can read all reviews on Google Maps.';
 
     if (!apiKey || apiKey === 'YOUR_GOOGLE_MAPS_API_KEY') {
       status.textContent = fallbackMessage;
