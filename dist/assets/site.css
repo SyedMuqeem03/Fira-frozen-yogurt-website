@@ -143,6 +143,7 @@ h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .footer-visit address { margin: 0 0 .45rem; color: var(--paper); font-size: .92rem; font-style: normal; line-height: 1.5; }
 .footer-action { display: inline-block; color: #f2c8d5; font-size: .9rem; font-weight: 700; text-underline-offset: .22em; }
 .footer-action:hover { color: white; }
+.footer-social-links { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; }
 .footer-location { margin: .7rem 0 0; color: rgba(247, 243, 233, .7); font-size: .82rem; }
 .site-footer nav { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; }
 .site-footer nav a { color: var(--paper); font-size: .88rem; }
